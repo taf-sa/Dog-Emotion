@@ -1,0 +1,11 @@
+training_plot.png
+training_history.pkl
+matrice_confusion.png
+matrice_confusion_efficientnet.png
+courbe_accuracy.png
+courbe_accuracy_efficientnet.png
+courbe_loss.png
+ courbe_accuracy.png
+courbe_loss_efficientnet.png
+courbe_performance.png
+env
